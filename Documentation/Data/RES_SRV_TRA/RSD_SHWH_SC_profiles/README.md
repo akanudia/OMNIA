@@ -67,7 +67,7 @@ All timestamps are in **GMT**, and values represent **average hourly demand**.##
 ## Directory Structure
 
 ```
-/SHWH & SC profiles for HE and LE zones/
+/RSD_SHWH_SC_profiles/
 │
 ├── SHWH_distribution.csv
 ├── SC_distribution.csv

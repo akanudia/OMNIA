@@ -18,51 +18,47 @@ In this folder you can find any document (pdf, word, excel, scripts) shared by t
 ## Repository Structure  
 
 ```bash
-│Energy Balance
-│Model Naming conventions
-│OMNIA_RES_SRV_TRA/
-  ├── Documentation RES_SRV_TRA
-  │   │   ├── Documentation_RES_SRV_OMNIA/
-  │   │   └── Documentation_TRA_OMNIA/
-  ├── Residential_Sector/
-  │   └── Codes_&_Data/
-  │       ├── SHWH & SC profiles for HE and LE zones/
-  ├── Transport_Sector/
-      └── Codes_&_Data/
-          ├── Navigation_IMO_data/
-          └── Aviation_share_of_short_flights/
-``` 	  └── Share public and privates/
+Documentation/Data/
+├── EnergyBalance/
+├── NamingConventions/
+└── RES_SRV_TRA/
+    ├── Docs/                         (Documentation_RES_SRV_OMNIA, Documentation_TRA_OMNIA)
+    ├── RSD_SHWH_SC_profiles/         (residential SHWH & SC profiles for HE and LE zones)
+    ├── TRA_Aviation_short_flights/   (aviation: share of short flights)
+    ├── TRA_Navigation_IMO/           (navigation, IMO data)
+    └── TRA_Shares_public_private/    (shares public - private)
+```
 
 
 ## Components and Functions
 
-### 1. 📁 `Energy Balance
+### 1. 📁 `EnergyBalance
 Description of the pipeline to generate the final Energy Balance from UNSD sources`  
 
-### 1. 📁 `Model Naming Convention`  
+### 1. 📁 `NamingConventions/`  
 Description of the naming convention used in the model
 
-### 1. 📁 `Documentation_RES_SRV_TRA/`  
+### 1. 📁 `RES_SRV_TRA/Docs/`  
 General documentation hub for the work package components, including:
 
 - **📄 Documentation_RES_SRV_OMNIA/**  
     Describes the modelling updates and data input and elaborations methodology for the **Residential, Services and transport** sectors, including:
 
-### 2. 🏘️ `Residential_Sector/Codes_&_Data/`  
+### 2. 🏘️ `RES_SRV_TRA/` (residential)  
 
-- **`SHWH & SC profiles for HE and LE zones/`**  
+- **`RSD_SHWH_SC_profiles/`**  
   Scripts and data for generating **Solar Hot Water Heating (SHWH)** and **Space Cooling (SC)** demand profiles.  
   These are split between High-Intensity (HE) and Low-Intensity (LE) energy use zones across OMNIA regions.
 
-### 3. 🚛 `Transport_Sector/Codes_&_Data/`  
+### 3. 🚛 `RES_SRV_TRA/` (transport)  
 
-- **`Navigation (IMO data)/`**  
+- **`TRA_Navigation_IMO/`**  
   Python/MATLAB scripts and IMO datasets for estimating maritime fuel demand based on:
   - Vessel types
   - Deadweight tonnage (DWT)
   - Fuel use per region
 
-- **`Aviation - share of short flights/`**  
+- **`TRA_Aviation_short_flights/`**  
   Python code to:
   - Classify aviation routes as short-haul or long-haul
   - Estimate share of short flights in total air traffic
